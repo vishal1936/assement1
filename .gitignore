@@ -1,0 +1,47 @@
+# Next.js build output
+.next/
+out/
+
+# Dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Production
+build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS system files
+.DS_Store
+Thumbs.db
+
+# VSCode settings
+.vscode/
+
+# Optional npm cache directory
+.npm/
+
+# Tailwind IntelliSense cache
+.tailwindcss/
+
+# Typescript build (not required now but safe)
+*.tsbuildinfo
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+
+# Local environment config
+*.local
+
+# Lint cache
+.eslintcache

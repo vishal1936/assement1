@@ -1,0 +1,69 @@
+[
+  {
+    "id": "1",
+    "name": "Kiran Pasula",
+    "email": "kiranpasula@gmail.com",
+    "phone": "+1(408) 555-9876",
+    "branch": "Sunnyvale-USA",
+    "manager": "Rajashree Pawar",
+    "employee": "Ramya Subramanian",
+    "address": "123 Sunnyvale Ave, CA",
+    "invoices": [
+      {
+        "invoiceNo": "INV-00000302",
+        "date": "2025-09-26",
+        "billedBy": "Sudhakar Narayanappa",
+        "grossTotal": "$650.00",
+        "netTotal": "$0",
+        "amountDue": "$0",
+        "lastUpdated": "2025-09-27 02:37"
+      },
+      {
+        "invoiceNo": "INV-00000303",
+        "date": "2025-08-14",
+        "billedBy": "Sudhakar Narayanappa",
+        "grossTotal": "$450.00",
+        "netTotal": "$0",
+        "amountDue": "$0",
+        "lastUpdated": "2025-08-15 01:05"
+      }
+    ],
+    "documents": [
+      {
+        "name": "2024_Returns",
+        "date": "2025-09-08 09:28",
+        "type": "File Folder"
+      },
+      {
+        "name": "KYC",
+        "date": "2025-09-07 10:12",
+        "type": "PDF"
+      }
+    ],
+    "notifications": [
+      {
+        "info": "Client Kiran Pasula has uploaded new documents",
+        "date": "Sep 08 2025",
+        "time": "09:28"
+      },
+      {
+        "info": "INV-00000302 has been created",
+        "date": "Sep 08 2025",
+        "time": "09:28"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Amit Sharma",
+    "email": "amit.sharma@example.com",
+    "phone": "+1(415) 123-4567",
+    "branch": "San Francisco-USA",
+    "manager": "Prachi Babu",
+    "employee": "Vikram",
+    "address": "45 Market St, SF",
+    "invoices": [],
+    "documents": [],
+    "notifications": []
+  }
+]
